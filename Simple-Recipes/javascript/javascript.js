@@ -9,21 +9,31 @@ var modals = document.querySelectorAll(".recipe-modal");
 //Get the <span> element that closes the modal
 var closeBtn = document.getElementsByClassName("close-btn");
 
+//Stores the timer so it can be cancelled if the modal is closed early
+var modalTimer;
+
 //When the user clicks the recipe button, open the modal
 for (var i = 0; i < btns.length; i++) {
     btns[i].onclick = function (event) {
-        modal = document.querySelector(event.target.getAttribute("href"));
-        modal.style.display = "block"
+        var modal = document.querySelector(event.target.getAttribute("href"));
+        modal.style.display = "block";
+
+        //Cancels any countdown still running from a previous modal
+        clearTimeout(modalTimer);
+
+        //After 10 seconds (10000 milliseconds), close the modal automatically
+        modalTimer = setTimeout(function () {
+            modal.style.display = "none";
+        }, 10000);
     }
-}
-
-for (var i = 0; i < closeBtn.length; i++) {
-
 }
 
 //When the user clicks on <span> (x), close the modal
 for (var i = 0; i < closeBtn.length; i++) {
     closeBtn[i].onclick = function () {
+        //Stops the 10 second countdown since the user closed it themselves
+        clearTimeout(modalTimer);
+
         for (var index in modals) {
             if (modals[index].style) {
                 modals[index].style.display = "none";
@@ -72,5 +82,7 @@ document.getElementById('contactForm').addEventListener('submit',
             message: message,
             subscribe: document.getElementById('subscription').checked
         };
+    
     }
+
 );
