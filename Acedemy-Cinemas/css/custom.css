@@ -285,6 +285,42 @@ input[type="number"]:focus {
     /*Removes the default outline set by the browser*/
 }
  
+/*FAQ ACCORDION*/
+ 
+.accordion-item {
+    border: 3px solid var(--main-color);
+    background-color: rgba(225, 225, 225, 0.9);
+}
+ 
+/*Question buttons*/
+.accordion-button {
+    font-family: var(--main-font-family);
+    font-size: 25px;
+    color: var(--accent-color);
+    background-color: rgba(225, 225, 225, 0.9);
+}
+ 
+/*The open question turns maroon with yellow text*/
+.accordion-button:not(.collapsed) {
+    background-color: var(--secondary-color);
+    color: var(--main-color-accent);
+}
+ 
+/*Turns the open question's blue arrow white*/
+.accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+ 
+/*Overrides Bootstrap's blue focus glow*/
+.accordion-button:focus {
+    border-color: var(--secondary-color);
+    box-shadow: none;
+}
+ 
+.accordion-body {
+    font-size: 20px;
+}
+ 
 /*CONTACT FORM*/
  
 .form-control {
@@ -337,14 +373,17 @@ selector stying*/
 }
  
 /*TOAST*/
+/*Centers the toast on the screen*/
 .custom-toast {
     position: fixed;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     z-index: 1100;
+    /*Keeps the toast above the sticky navbar*/
 }
-
+ 
+/*Shows each \n in the toast message as a new line*/
 .toast-body {
     white-space: pre-line;
     font-size: 18px;
