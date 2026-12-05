@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-
+ 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,12 +14,8 @@
     <!--Custom CSS for multiple screen sizes-->
     <link href="css/custom-css-media.css" rel="stylesheet">
 </head>
-
+ 
 <body>
-    <!--BOOTSTRAP JAVASCRIPT-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
-        crossorigin="anonymous"></script>
     <!--NAVBAR-->
     <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container-fluid">
@@ -62,7 +58,11 @@
             <!--BEN HUR-->
             <div class="d-flex flex-row flex-wrap spacer" id="ben-hur">
                 <div class="col-lg-5 mx-auto">
-                    <img src="images/ben-hur.jpg" class="img-fluid" alt="Ben-hur Movie Poster">
+                    <span class="d-inline-block" tabindex="0" data-bs-toggle="popover" data-bs-trigger="hover focus"
+                        data-bs-image="images/four-and-half-stars.png" data-bs-title="Ben Hur Rating">
+                        <img src="images/ben-hur.jpg" class="img-fluid" alt="Ben-hur Movie Poster">
+                    </span>
+ 
                 </div>
                 <div class="card col-lg-5 mx-auto">
                     <div class="card-body">
@@ -98,8 +98,7 @@
                     </div>
                 </div>
             </div>
-        </div>
-        <!--THE DAY THE EARTH STOOD STILL-->
+            <!--THE DAY THE EARTH STOOD STILL-->
         <div class="d-flex flex-row flex-wrap-reverse spacer" id="stood-still">
             <div class="card col-lg-5 mx-auto">
                 <div class="card-body">
@@ -135,51 +134,58 @@
                 </div>
             </div>
             <div class="col-lg-5 mx-auto">
-                <img src="images/earth-stood-still.jpg" class="img-fluid"
-                    alt="The Day The Earth Stood Still Movie Poster">
+                <span class="d-inline-block" tabindex="0" data-bs-toggle="popover" data-bs-trigger="hover focus"
+                    data-bs-image="images/four-stars.png" data-bs-title="The Day The Earth Stood Still Rating">
+                    <img src="images/earth-stood-still.jpg" class="img-fluid"
+                        alt="The Day The Earth Stood Still Movie Poster">
+                </span>
+ 
             </div>
         </div>
-
+ 
         <!--VERTIGO-->
         <div class="d-flex flex-row flex-wrap spacer" id="vertigo">
             <div class="col-lg-5 mx-auto">
-                <img src="images/vertigo.jpg" class="img-fluid" alt="vertigo Movie Poster">
+                <span class="d-inline-block" tabindex="0" data-bs-toggle="popover" data-bs-trigger="hover focus"
+                    data-bs-image="images/four-and-a-half-stars.png" data-bs-title="Vertigo Rating">
+                    <img src="images/vertigo.jpg" class="img-fluid" alt="Vertigo Movie Poster">
+                </span>
             </div>
             <div class="card col-lg-5 mx-auto">
-                <div class="card-body">
-                    <h3 class="card-title">Vertigo</h3>
-                    <!--VERTIGO MOVIE DESCRIPTION-->
-                    <p class="lead">
-                        A former San Francisco police detective juggles wrestling with
-                        his personal demons and becoming obsessed with the hauntingly
-                        beautiful woman he has been hired to trail, who may be deeply disturbed.
+                    <div class="card-body">
+                        <h3 class="card-title">Vertigo</h3>
+                        <!--VERTIGO MOVIE DESCRIPTION-->
+                        <p class="lead">
+                            A former San Francisco police detective juggles wrestling with
+                            his personal demons and becoming obsessed with the hauntingly
+                            beautiful woman he has been hired to trail, who may be deeply disturbed.
+                            <br>
+                            <br>
+                            <b>Director:</b> Alfred Hitchcock
+                            <br>
+                            <b>Starring:</b> James Stewart | Kim Novak | Barbara Bel Geddes
+                        </p>
                         <br>
                         <br>
-                        <b>Director:</b> Alfred Hitchcock
-                        <br>
-                        <b>Starring:</b> James Stewart | Kim Novak | Barbara Bel Geddes
-                    </p>
-                    <br>
-                    <br>
-                    <!--VERTIGO SHOW TIMES-->
-                    <h4 class="card-title">Show Times</h4>
-                    <div class="row">
-                        <div class="col">
-                            <a class="btn" href="#tickets" role="button">10:00AM</a>
-                            <a class="btn" href="#tickets" role="button">11:30AM</a>
-                            <a class="btn" href="#tickets" role="button">1:10PM</a>
+                        <!--VERTIGO SHOW TIMES-->
+                        <h4 class="card-title">Show Times</h4>
+                        <div class="row">
+                            <div class="col">
+                                <a class="btn" href="#tickets" role="button">10:00AM</a>
+                                <a class="btn" href="#tickets" role="button">11:30AM</a>
+                                <a class="btn" href="#tickets" role="button">1:10PM</a>
+                            </div>
                         </div>
-                    </div>
-                    <div class="row">
-                        <div class="col">
-                            <a class="btn" href="#tickets" role="button">2:30PM</a>
-                            <a class="btn" href="#tickets" role="button">4:50PM</a>
-                            <a class="btn" href="#tickets" role="button">8:00PM</a>
+                        <div class="row">
+                            <div class="col">
+                                <a class="btn" href="#tickets" role="button">2:30PM</a>
+                                <a class="btn" href="#tickets" role="button">4:50PM</a>
+                                <a class="btn" href="#tickets" role="button">8:00PM</a>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
         </div>
     </section>
     <!--TICKETS-->
@@ -192,7 +198,7 @@
                     <div class="card text-center">
                         <h5 class="card-title">Please select a movie</h5>
                         <div class="card-body">
-                            <select class="form-select" aria-label="Movie title selction">
+                            <select id="movieSelect" class="form-select" aria-label="Movie title selection">
                                 <option selected>Select movie</option>
                                 <option value="1">Ben-Hur</option>
                                 <option value="2">The Day the Earth Stood Still</option>
@@ -206,9 +212,9 @@
                     <div class="card text-center">
                         <h5 class="card-title">Please select a show time</h5>
                         <div class="card-body">
-                            <select class="form-select" aria-label="Show time selction">
+                            <select id="timeSelect" class="form-select" aria-label="Show time selection">
                                 <option selected>Select time</option>
-                                <option value="1">10:10 AM</option>
+                                <option value="1">10:00 AM</option>
                                 <option value="2">11:30 AM</option>
                                 <option value="3">1:10 PM</option>
                                 <option value="4">2:30 PM</option>
@@ -223,7 +229,7 @@
                     <div class="card text-center">
                         <h5 class="card-title">Please select Number of tickets</h5>
                         <div class="card-body">
-                            <input type="number" id="quantity" value="1" step="1">
+                            <input type="number" id="quantity" value="1" min="1" step="1">
                         </div>
                     </div>
                 </div>
@@ -231,11 +237,22 @@
             <!--BUY TICKETS BUTTON-->
             <div class="row justify-content-center">
                 <div class="col-auto">
-                    <button type="submit" class="btn yellow-btn">Buy Tickets</button>
+                    <button type="submit" class="btn yellow-btn" onclick="buyTickets()">Buy Tickets</button>
                 </div>
             </div>
         </div>
     </section>
+    <!--Bootstrap toast-->
+    <div id="toastDisplay" class="custom-toast toast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+            <strong class="me-auto">Ticket information</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div id="toastBody" class="toast-body">
+            <!--Selected options will be displayed here-->
+        </div>
+    </div>
+ 
     <!--CONTACT FORM-->
     <section>
         <div class="container" id="contact">
@@ -262,9 +279,9 @@
         <div class="container-fluid">
             <footer class="d-flex flex-wrap justify-content-center align-items-center py-3">
                 <p class="col-md-4 mb-0 footer-text">&copy; Academy Cinemas</p>
-
-                <img src="images/logo.png" class="col-md-4 footer-img" alt="Academy Cinams logo">
-
+ 
+                <img src="images/logo.png" class="col-md-4 footer-img" alt="Academy Cinemas logo">
+ 
                 <ul class="nav col-md-4 justify-content-end">
                     <li class="nav-item"><a href="#now-playing" class="nav-link px-2 footer-text">Now Playing</a></li>
                     <li class="nav-item"><a href="#tickets" class="nav-link px-2 footer-text">Tickets</a></li>
@@ -272,8 +289,15 @@
                 </ul>
             </footer>
         </div>
-
+ 
     </section>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
+        integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
+        integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
+        crossorigin="anonymous"></script>
+    <script src="javascript/javascript.js"></script>
 </body>
-
+ 
 </html>
